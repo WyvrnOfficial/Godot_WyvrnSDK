@@ -1,0 +1,33 @@
+# Build output
+*.o
+*.obj
+*.os
+*.res
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.exp
+*.pdb
+*.ilk
+.sconsign*.dblite
+.scons_cache/
+/build/
+src/gen/
+
+# Prebuilt addon binaries are committed so the addon works straight from a clone
+!demo/addons/wyvrnsdk/bin/
+!demo/addons/wyvrnsdk/bin/*.dll
+
+# godot-cpp is a submodule; never track its generated bindings or build output
+godot-cpp/bin/
+godot-cpp/gen/
+
+# Godot
+.godot/
+*.import
+
+# C# / .NET
+.vs/
+*.user
